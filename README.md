@@ -1,10 +1,9 @@
-# Aequa Holding · sito web
+# Aequa Holding website
 
-Sito statico (HTML, CSS, JS), nessuna build necessaria. Italiano e inglese. Palette: Avorio #F7F3EB (base), Inchiostro #0F2A2E, Ottone #B08D57, Sabbia #E4D9C4.
+English-language corporate website. It uses static HTML, CSS and JavaScript and requires no build step. GitHub Pages publishes from the root of the `main` branch.
 
-Anteprima locale: `python3 -m http.server` e apri http://localhost:8000.
-Pubblicazione: GitHub Pages dal branch `main`, cartella root.
+Open `index.html` in a browser to review the home page. The legal page is linked in the footer. The photographs are included as local WebP files. The gallery rotates automatically, has manual navigation and pause controls, and respects reduced-motion preferences. The source credit links are listed on the legal page.
 
-Foto: Unsplash (licenza Unsplash), caricate dal CDN di Unsplash. Crediti nel footer: Leon Macapagal, Spl Interiors, Dawid Tkocz.
+Before release, confirm the legal entity name, legal form, registration jurisdiction, public company and privacy contacts, and any corporate particulars that should appear on the site. Confirm that the investment, development and asset-management descriptions reflect the company’s actual activities. Review the privacy notice against the applicable jurisdiction and the handling of future enquiries.
 
-Da completare: indirizzo, email, telefono, forma giuridica, licenza/TRN (segnaposto tra parentesi quadre). I testi sulle attività (investimenti, sviluppo, gestione degli asset) sono una bozza da confermare.
+The site has no property listings, enquiry forms, analytics tags or site-set cookies. If these features are added, review the relevant disclosures and, for advertising, any applicable permit requirements before publishing.

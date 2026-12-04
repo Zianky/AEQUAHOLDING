@@ -1,128 +1,120 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aequa Holding · Investimenti immobiliari · Dubai</title>
-<meta name="description" content="Aequa Holding, società holding con sede a Dubai attiva nel real estate: investimenti, sviluppo e gestione di asset immobiliari negli Emirati Arabi Uniti.">
-<meta name="theme-color" content="#F7F3EB">
-<meta property="og:title" content="Aequa Holding · Dubai">
-<meta property="og:description" content="Investimenti, sviluppo e gestione di asset immobiliari negli Emirati Arabi Uniti.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&family=Noto+Naskh+Arabic:wght@500&display=swap">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F3EB">
+  <title>Aequa Holding | UAE Real Estate</title>
+  <meta name="description" content="Aequa Holding is a Dubai-based holding company focused on real estate investment, development and asset management in the United Arab Emirates.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aequa Holding | UAE Real Estate">
+  <meta property="og:description" content="Real estate investment, development and asset management in the United Arab Emirates.">
+  <link rel="icon" href="assets/aequa-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
-<header class="top">
-  <a class="brand" href="#top" aria-label="Aequa Holding">
-    <img src="assets/symbol.svg" alt="" width="34" height="32">
-    <span class="word">AEQUA</span>
-  </a>
-  <nav aria-label="Principale">
-    <a href="#chi-siamo" data-i18n="nav_about">Chi siamo</a>
-    <a href="#attivita" data-i18n="nav_work">Attività</a>
-    <a href="#approccio" data-i18n="nav_approach">Approccio</a>
-    <a href="#contatti" data-i18n="nav_contact">Contatti</a>
-  </nav>
-  <button class="lang" type="button" id="lang" aria-label="Switch language">EN</button>
-</header>
-
-<main id="main">
-  <section class="hero" id="top">
-    <div class="hero-text">
-      <p class="eyebrow" data-i18n="hero_eyebrow">Holding immobiliare · Dubai</p>
-      <h1 data-i18n="hero_title">Costruiamo valore immobiliare con la stessa misura da entrambi i lati.</h1>
-      <p class="lead" data-i18n="hero_lead">Aequa Holding investe, sviluppa e gestisce immobili negli Emirati Arabi Uniti. Due soci, quote uguali, una sola visione di lungo periodo.</p>
-      <div class="cta">
-        <a class="btn" href="#contatti" data-i18n="hero_cta">Contattaci</a>
-        <a class="link" href="#attivita" data-i18n="hero_cta2">Le nostre attività</a>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="Aequa Holding home">
+        <img src="assets/aequa-intreccio.png" alt="" width="185" height="50">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#focus">Focus</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <figure class="arch">
-      <img src="https://images.unsplash.com/photo-1661630802936-5ff15855cd1f?auto=format&fit=crop&w=1100&q=75" alt="Skyline di Dubai al tramonto" data-i18n-alt="alt_skyline" width="1100" height="1400" fetchpriority="high">
-    </figure>
-  </section>
+  </header>
 
-  <section class="block" id="chi-siamo">
-    <div class="about">
-      <figure class="arch small">
-        <img src="https://images.unsplash.com/photo-1746517757473-7c88850e539b?auto=format&fit=crop&w=900&q=75" alt="Interno residenziale luminoso con toni beige e bianco" data-i18n-alt="alt_interior" loading="lazy" width="900" height="1100">
-      </figure>
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Dubai, United Arab Emirates</p>
+        <h1 id="hero-title">Real estate for the long term.</h1>
+        <p class="intro">Aequa Holding is a Dubai-based holding company focused on real estate investment, development and asset management in the UAE.</p>
+        <a class="button" href="#focus">Our areas of focus</a>
+      </div>
+      <div class="hero-gallery" data-gallery role="region" aria-label="Photographs of the United Arab Emirates">
+        <div class="gallery-stage">
+          <figure class="hero-image" data-slide>
+            <img src="assets/dubai-skyline.webp" alt="The Burj Khalifa and surrounding Dubai skyline at sunset" width="1500" height="1000" fetchpriority="high">
+            <figcaption>Dubai skyline</figcaption>
+          </figure>
+          <figure class="hero-image" data-slide hidden>
+            <img src="assets/abu-dhabi-architecture.webp" alt="Marble arches and domes of the Sheikh Zayed Grand Mosque" width="1500" height="1002" loading="lazy" decoding="async">
+            <figcaption>Abu Dhabi architecture</figcaption>
+          </figure>
+        </div>
+        <div class="gallery-controls" data-gallery-controls hidden>
+          <button type="button" data-playback aria-label="Pause photo rotation">Pause</button>
+          <div>
+            <button type="button" data-prev aria-label="Previous photo">Previous</button>
+            <button type="button" data-next aria-label="Next photo">Next</button>
+          </div>
+          <span class="visually-hidden" data-gallery-status role="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus section shell" id="focus" aria-labelledby="focus-title">
       <div>
-        <p class="eyebrow" data-i18n="about_eyebrow">Chi siamo</p>
-        <h2 data-i18n="about_title">Una holding costruita sulla parità.</h2>
-        <p data-i18n="about_p1">Aequa Holding è una società con sede a Dubai, nata dall’incontro di due soci con quote uguali. “Aequa” è il latino per “pari”: il nome dice come la società è fatta e come intende decidere.</p>
-        <p data-i18n="about_p2">Il nostro simbolo è un arco diviso a metà, in due colori. Richiama il portico arabo (riwaq) e il portico italiano: due tradizioni, una sola struttura.</p>
-        <p class="ar" lang="ar" dir="rtl">إيكوا القابضة</p>
+        <p class="eyebrow">Areas of focus</p>
+        <h2 id="focus-title">From acquisition to ownership.</h2>
       </div>
-    </div>
-  </section>
+      <div class="focus-list">
+        <details name="focus" open>
+          <summary>Investment</summary>
+          <p>Review residential and commercial opportunities with attention to location, property condition, income potential and long-term operating costs.</p>
+        </details>
+        <details name="focus">
+          <summary>Development</summary>
+          <p>Assess the feasibility, design and delivery of development opportunities. Review the scope, approvals and project costs before committing capital.</p>
+        </details>
+        <details name="focus">
+          <summary>Asset management</summary>
+          <p>Review occupancy, operating costs and capital expenditure over the holding period to inform decisions about each property.</p>
+        </details>
+      </div>
+    </section>
 
-  <section class="block sand" id="attivita">
-    <p class="eyebrow" data-i18n="work_eyebrow">Attività</p>
-    <h2 class="wide" data-i18n="work_title">Tre modi di lavorare sull’immobile.</h2>
-    <ul class="cards">
-      <li>
-        <span class="n">01</span>
-        <h3 data-i18n="w1_t">Investimenti</h3>
-        <p data-i18n="w1_p">Acquisizione di immobili residenziali e commerciali selezionati con criteri di posizione, qualità e redditività nel tempo.</p>
-      </li>
-      <li>
-        <span class="n">02</span>
-        <h3 data-i18n="w2_t">Sviluppo</h3>
-        <p data-i18n="w2_p">Iniziative di sviluppo seguite dall’idea al completamento, insieme a partner locali qualificati.</p>
-      </li>
-      <li>
-        <span class="n">03</span>
-        <h3 data-i18n="w3_t">Gestione degli asset</h3>
-        <p data-i18n="w3_p">Gestione e valorizzazione del patrimonio, con rendicontazione chiara per i soci e per i partner.</p>
-      </li>
-    </ul>
-  </section>
+    <section class="approach section" id="approach" aria-labelledby="approach-title">
+      <div class="shell approach-grid">
+        <div class="approach-copy">
+          <p class="eyebrow">Our approach</p>
+          <h2 id="approach-title">How we assess a property.</h2>
+          <p>We start with the site, its permitted use and how it can be operated. These details shape the budget, timing and case for ownership.</p>
+        </div>
+        <dl>
+          <div><dt>Due diligence</dt><dd>Title, permitted use, property condition and material risks.</dd></div>
+          <div><dt>Financial review</dt><dd>Acquisition costs, operating assumptions and the effect of changes in occupancy or costs.</dd></div>
+          <div><dt>Ownership plan</dt><dd>Maintenance, capital requirements and options over the holding period.</dd></div>
+        </dl>
+      </div>
+    </section>
 
-  <section class="band">
-    <img src="https://images.unsplash.com/photo-1768463852017-921060ff24fe?auto=format&fit=crop&w=2000&q=70" alt="Yacht davanti ai grattacieli di Dubai Marina al tramonto" data-i18n-alt="alt_marina" loading="lazy" width="2000" height="900">
-    <p class="band-text" data-i18n="band">Dubai e gli Emirati: un mercato aperto agli investitori internazionali.</p>
-  </section>
-
-  <section class="block" id="approccio">
-    <p class="eyebrow" data-i18n="values_eyebrow">Approccio</p>
-    <div class="cols">
-      <h2 data-i18n="values_title">Poche regole, rispettate.</h2>
-      <ul class="values">
-        <li><h3 data-i18n="v1_t">Parità</h3><p data-i18n="v1_p">Ogni decisione importante nasce da due voci con lo stesso peso.</p></li>
-        <li><h3 data-i18n="v2_t">Chiarezza</h3><p data-i18n="v2_p">Strutture semplici, regole scritte, rapporti trasparenti con i partner.</p></li>
-        <li><h3 data-i18n="v3_t">Continuità</h3><p data-i18n="v3_p">Scelte pensate per durare, senza rincorrere la moda del momento.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="block sand" id="contatti">
-    <p class="eyebrow" data-i18n="contact_eyebrow">Contatti</p>
-    <div class="cols">
+    <section class="contact section shell" id="contact" aria-labelledby="contact-title">
       <div>
-        <h2 data-i18n="contact_title">Parliamone.</h2>
-        <p class="note" data-i18n="contact_p">Scrivici per proposte di investimento, partnership e collaborazioni.</p>
+        <p class="eyebrow">Corporate enquiries</p>
+        <h2 id="contact-title">Aequa Holding</h2>
       </div>
-      <address>
-        <p><span data-i18n="c_addr">Indirizzo</span><br>[Indirizzo], Dubai, UAE</p>
-        <p><span data-i18n="c_mail">Email</span><br>[nome@dominio]</p>
-        <p><span data-i18n="c_tel">Telefono</span><br>[+971 00 000 0000]</p>
-      </address>
-    </div>
-  </section>
-</main>
+      <div>
+        <p class="contact-location">Dubai, United Arab Emirates</p>
+        <p>Corporate contact details will be published here once available.</p>
+      </div>
+    </section>
+  </main>
 
-<footer>
-  <div class="f1">
-    <img src="assets/symbol.svg" alt="" width="22" height="21">
-    <p>© <span id="y">2026</span> Aequa Holding [FORMA GIURIDICA] · Dubai, UAE · [Licenza / TRN]</p>
-  </div>
-  <p class="credits"><span data-i18n="credits">Foto</span>: Leon Macapagal, Spl Interiors, Dawid Tkocz · <a href="https://unsplash.com/license" rel="noopener">Unsplash</a></p>
-</footer>
-<script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-name">© <span id="copyright-year">2026</span> Aequa Holding</div>
+      <nav aria-label="Legal">
+        <a href="legal.html#disclaimer">Website disclaimer</a>
+        <a href="legal.html#privacy">Privacy and cookies</a>
+        <a href="legal.html#credits">Photo credits</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
