@@ -23,7 +23,9 @@ if (sectionLinks.size && 'IntersectionObserver' in window) {
       sectionLinks.get(entry.target.id)?.setAttribute('aria-current', 'location');
     });
   }, { rootMargin: '-22% 0px -55% 0px' });
-  sections.forEach(section => observer.observe(section));
+  sections.forEach(section => {
+    if (sectionLinks.has(section.id)) observer.observe(section);
+  });
 }
 
 const gallery = document.querySelector('[data-gallery]');
@@ -32,6 +34,7 @@ if (gallery) {
   const controls = gallery.querySelector('[data-gallery-controls]');
   const playback = gallery.querySelector('[data-playback]');
   const status = gallery.querySelector('[data-gallery-status]');
+  const positionControls = gallery.querySelector('[data-gallery-positions]');
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let current = 0;
   let playing = !motion.matches;
@@ -39,11 +42,29 @@ if (gallery) {
   let focused = false;
   let timer;
 
-  function changePhoto(direction, announce = false) {
+  const captions = slides.map(slide => slide.querySelector('figcaption').textContent);
+  const positions = captions.map((caption, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', caption);
+    button.setAttribute('aria-pressed', String(index === current));
+    button.addEventListener('click', () => showPhoto(index, true));
+    positionControls.append(button);
+    return button;
+  });
+
+  function showPhoto(index, announce = false) {
+    if (index === current) return;
     slides[current].hidden = true;
-    current = (current + direction + slides.length) % slides.length;
+    positions[current].setAttribute('aria-pressed', 'false');
+    current = index;
     slides[current].hidden = false;
-    if (announce) status.textContent = slides[current].querySelector('figcaption').textContent;
+    positions[current].setAttribute('aria-pressed', 'true');
+    if (announce) status.textContent = captions[current];
+  }
+
+  function changePhoto(direction, announce = false) {
+    showPhoto((current + direction + slides.length) % slides.length, announce);
   }
 
   function updateTimer() {
@@ -80,5 +101,6 @@ if (gallery) {
     }
   });
   controls.hidden = false;
+  positionControls.hidden = false;
   updatePlayback();
 }
